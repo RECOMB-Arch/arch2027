@@ -13,7 +13,7 @@ Variables to edit:
 
 title: RECOMB-Arch  
 year: 2027  
-dates: "May 15/16, 2027"  
+dates: "May 16, 2027"  
 iteration: "Second"  
 location: "Toronto, Canada"  
 pc_chair1: "Can Firtina"  
@@ -29,7 +29,7 @@ deadlines:
   author_notification: "March 7, 2027"  
   poster_and_short_talk_submission: "March 24, 2027, 23:59 AoE"  
   poster_and_short_talk_notification: "Rolling, shortly after submission"  
-  conference_dates: "May 15/16, 2027"  
+  conference_dates: "May 16, 2027"  
 
 links:
   easychair: "https://easychair.org/conferences/?conf=recomb2027"  
