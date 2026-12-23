@@ -70,6 +70,7 @@ minima:
 social_links:
   - title: Email
     icon: envelope
+    style: solid
     url: "mailto:recombarch@gmail.com"
   - title: RECOMB-Arch at X
     icon: x-twitter
