@@ -78,10 +78,9 @@ social_links:
   - title: RECOMB-Arch at LinkedIn
     icon: linkedin
     url: "https://www.linkedin.com/groups/16421006/"
-
-#  - title: RECOMB-Arch at BlueSky
-#    icon: bluesky
-#    url: "TODO https://bsky.app/profile/recombarch.bsky.social"
+  - title: RECOMB-Arch at Bluesky
+    icon: bluesky
+    url: "https://bsky.app/profile/recombarch.bsky.social"
 
 #
 #   Hide syndication feed subscription link.
