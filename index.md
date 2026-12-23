@@ -16,7 +16,7 @@ For more about our history, see our [history page](https://recomb-arch.github.io
 
 ### Contact details
 
-- Email: [recombarch@gmail.com](mailto:recombarch@gmail.com)
+- Email: [recombarch@gmail.com](mailto:recombarch@gmail.com?cc=firtina@umd.edu) (cc: [firtina@umd.edu](mailto:firtina@umd.edu))
 - X: [@RECOMBarch](https://x.com/RECOMBarch)
 - YouTube: [@recomb-arch](https://www.youtube.com/@recomb-arch)
 - LinkedIn: [RECOMB-Arch group](https://www.linkedin.com/groups/16421006/)

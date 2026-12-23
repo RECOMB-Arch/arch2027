@@ -97,4 +97,4 @@ There is a mandatory abstract submission deadline on **{{ site.deadlines.abstrac
 
 ### Contact
 
-All questions about submissions should be emailed to the Program Committee Chair, [{{ site.pc_chair1 }}]({{ site.links.pc_chair1 }}).
+All questions about submissions should be emailed to the Program Committee Chair, {{ site.pc_chair1 }}, at [recombarch@gmail.com](mailto:recombarch@gmail.com?cc=firtina@umd.edu) (cc: [firtina@umd.edu](mailto:firtina@umd.edu)).

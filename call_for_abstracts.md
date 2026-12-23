@@ -18,4 +18,4 @@ Please submit an abstract of up to 250 words that describes the primary results 
 
 Abstracts are submitted via the [RECOMB {{ site.year }} EasyChair system]({{ site.links.easychair }}). Click "New Submission" in the "author" portal and select the "{{ site.title }} {{ site.year }} Abstracts" track. The submission system will close on **{{ site.deadlines.poster_and_short_talk_submission }}**. Authors will be notified shortly after submission.
 
-For further questions, please contact the Program Committee Chair, [{{ site.pc_chair1 }}]({{ site.links.pc_chair1 }}).
+For further questions, please contact the Program Committee Chair, {{ site.pc_chair1 }}, at [recombarch@gmail.com](mailto:recombarch@gmail.com?cc=firtina@umd.edu) (cc: [firtina@umd.edu](mailto:firtina@umd.edu)).
