@@ -16,6 +16,6 @@ All deadlines are at 23:59 Anywhere on Earth (AoE).
 
 Please submit an abstract of up to 250 words that describes the primary results of your talk or poster. The abstract should be entered as plain text in the submission form. Authors may also upload an optional PDF of up to 2 pages (Letter or A4 format), which can include figures. Your submission should also include the authors, their affiliations, and the email address of at least the contact author, as requested by the submission system.
 
-Abstracts are submitted via the [RECOMB {{ site.year }} EasyChair system]({{ site.links.easychair }}). Click "New Submission" in the "author" portal and select the {{ site.title }} {{ site.year }} abstracts track. The submission system will close on **{{ site.deadlines.poster_and_short_talk_submission }}**. Authors will be notified shortly after submission.
+Abstracts are submitted via the [RECOMB {{ site.year }} EasyChair system]({{ site.links.easychair }}). Click "New Submission" in the "author" portal and select the "{{ site.title }} {{ site.year }} Abstracts" track. The submission system will close on **{{ site.deadlines.poster_and_short_talk_submission }}**. Authors will be notified shortly after submission.
 
 For further questions, please contact the Program Committee Chair, [{{ site.pc_chair1 }}]({{ site.links.pc_chair1 }}).

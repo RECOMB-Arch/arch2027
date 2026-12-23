@@ -18,7 +18,7 @@ Submit via the [RECOMB {{ site.year }} EasyChair system]({{ site.links.easychair
 - **Submission deadline**: {{ site.deadlines.poster_and_short_talk_submission }}
 - **Author notification**: {{ site.deadlines.poster_and_short_talk_notification }}
 
-Submit via the [RECOMB {{ site.year }} EasyChair system]({{ site.links.easychair }}) by selecting the {{ site.title }} abstracts track. See the [Call for Abstracts]({{ '/call_for_abstracts' | relative_url }}) for details.
+Submit via the [RECOMB {{ site.year }} EasyChair system]({{ site.links.easychair }}) by selecting the "{{ site.title }} {{ site.year }} Abstracts" track. See the [Call for Abstracts]({{ '/call_for_abstracts' | relative_url }}) for details.
 
 ## Conference
 
