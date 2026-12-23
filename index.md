@@ -6,7 +6,9 @@ layout: home
 
 ### {{ site.iteration }} RECOMB Satellite Conference on Hardware Acceleration of Bioinformatics Workloads
 
-{{ site.title }} {{ site.year }} is the {{ site.iteration | downcase }} edition of the RECOMB Satellite Conference on Hardware Acceleration of Bioinformatics Workloads. It will take place in {{ site.location }} ({{ site.dates }}), as a satellite of [RECOMB {{ site.year }}](https://recomb.org/recomb{{ site.year }}). The conference brings together researchers from the bioinformatics, computational biology, and computer architecture communities to advance the acceleration of bioinformatics analysis (e.g., genome, transcriptome, and proteome analysis) through hardware-software co-design, hardware accelerators, and software systems tailored for new hardware, including compiler optimizations, APIs, and DSLs.
+{{ site.title }} {{ site.year }} is the {{ site.iteration | downcase }} edition of the RECOMB Satellite Conference on Hardware Acceleration of Bioinformatics Workloads. It will take place in {{ site.location }} ({{ site.dates }}), as a satellite of [RECOMB {{ site.year }}](https://recomb.org/recomb{{ site.year }}). The conference brings together researchers from the bioinformatics, computational biology, and computer architecture communities to accelerate bioinformatics analysis (e.g., genome, transcriptome, and proteome analyses) through efficient system designs that include hardware acceleration and software systems tailored to new hardware technologies.
+
+**Submissions are open** via [EasyChair]({{ site.links.easychair }}). See the [Call for Papers]({{ '/call_for_papers' | relative_url }}), the [Call for Abstracts]({{ '/call_for_abstracts' | relative_url }}), and the [key dates]({{ '/keydates_and_deadlines' | relative_url }}).
 
 For more about our history, see our [history page](https://recomb-arch.github.io/history/) or our [YouTube channel](https://www.youtube.com/@recomb-arch).
 
