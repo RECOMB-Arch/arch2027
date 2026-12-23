@@ -75,7 +75,7 @@ Abstracts describing original work, including software applications. These will 
 
 The authors of selected accepted proceedings track manuscripts will be invited to submit their manuscripts to the journal Bioinformatics, together with the {{ site.title }} reviews, where they will be considered through the journal's editorial review process.
 
-Accepted manuscripts will be listed on the {{ site.title }} {{ site.year }} website with links to their final versions on bioRxiv or arXiv. Any additional publication opportunities for accepted manuscripts will be announced on this page.
+Accepted manuscripts will be listed on the {{ site.title }} {{ site.year }} website with links to their final preprints or publications. Any additional publication opportunities for accepted manuscripts will be announced on this page.
 
 ## Submission Guidelines
 
@@ -93,7 +93,7 @@ Authors of accepted manuscripts that are not yet published **must post the final
 
 ### Abstract registration
 
-There is a mandatory abstract submission deadline on **{{ site.deadlines.abstract_submission }}**. This deadline allows the Program Committee to begin planning review assignments ahead of full paper submissions. After the abstract submission deadline has passed, new submissions will not be accepted, but authors can update the full paper submission before the paper submission deadline on **{{ site.deadlines.paper_submission }}**. Please ensure the abstract registration closely aligns with the full paper submission in terms of title, author list, and abstract content. "Placeholder" abstract registrations without meaningful descriptions will not be accepted. While minor updates to the abstract are allowed before the full paper submission deadline, any substantial changes to the title or abstract content risk being removed without consideration.
+There is a mandatory abstract submission deadline on **{{ site.deadlines.abstract_submission }}**. This deadline allows the Program Committee to begin planning review assignments ahead of full paper submissions. After the abstract submission deadline has passed, new submissions will not be accepted, but authors can update the full paper submission before the paper submission deadline on **{{ site.deadlines.paper_submission }}**. Please ensure the abstract registration closely aligns with the full paper submission in terms of title, author list, and abstract content. "Placeholder" abstract registrations without meaningful descriptions will not be accepted. Minor updates to the abstract are allowed before the full paper submission deadline.
 
 ### Contact
 
