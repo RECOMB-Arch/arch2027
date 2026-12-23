@@ -79,7 +79,7 @@ Accepted manuscripts will be listed on the {{ site.title }} {{ site.year }} webs
 
 ## Submission Guidelines
 
-Manuscripts must be submitted electronically in PDF format via the [EasyChair system]({{ site.links.easychair }}). Click "New Submission" in the "author" portal, select the "{{ site.title }} {{ site.year }}" track, and choose "Proceedings" or "Overlay" under "Submission Track" in the submission form.
+Manuscripts must be submitted electronically in PDF format via the [RECOMB {{ site.year }} EasyChair system]({{ site.links.easychair }}). Click "New Submission" in the "author" portal, select the "{{ site.title }} {{ site.year }}" track, and choose "Proceedings" or "Overlay" under "Submission Track" in the submission form.
 
 Authors of accepted manuscripts that are not yet published **must post the final version on a preprint server like bioRxiv or arXiv before the conference**. Reviewing is single-blind; authors are not required to anonymize their submissions.
 
