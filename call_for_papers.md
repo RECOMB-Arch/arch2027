@@ -12,7 +12,7 @@ The {{ site.iteration }} RECOMB Satellite Conference on Hardware Acceleration of
 Topics of interest include, but are not limited to:
 
 #### Hardware Acceleration Techniques and Architectures
-- GPU, FPGA, ASIC, Processing-In-Memory (PIM), and Neural Processing Unit (NPU) accelerators for core bioinformatics algorithms
+- CPU (e.g., SIMD), GPU, FPGA, ASIC, Processing-In-Memory (PIM), and Neural Processing Unit (NPU) acceleration of core bioinformatics algorithms
 - Hardware/software co-design for computational biology
 - Domain-Specific Architectures (DSAs) for bioinformatics workloads (e.g., aligners, variant callers)
 - Novel memory architectures and I/O optimization for large genomic datasets
